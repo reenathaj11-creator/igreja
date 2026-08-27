@@ -1,7 +1,7 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* config options here */
+  // Removed redirect from '/' to '/mural' so the new Home page can be displayed.
 };
 
 export default nextConfig;

@@ -1,0 +1,228 @@
+.pageWrapper {
+  min-height: 100vh;
+  width: 100vw;
+  background-color: var(--background);
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 200;
+  display: flex;
+  flex-direction: column;
+  overflow-y: auto;
+  overflow-x: hidden;
+}
+
+.header {
+  border-bottom: 1px solid var(--border);
+  background: var(--surface);
+  position: sticky;
+  top: 0;
+  z-index: 50;
+}
+
+.headerContainer {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 80px;
+  padding: 0 1.5rem;
+}
+
+.logoContainer {
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.logoContainer:hover {
+  transform: scale(1.05);
+}
+
+.headerButtons {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+}
+
+@media (min-width: 768px) {
+  .headerButtons {
+    gap: 1rem;
+  }
+}
+
+.btnOutline {
+  background: transparent;
+  color: var(--text);
+  border: 1px solid var(--border);
+  padding: 0.4rem 0.75rem;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 0.75rem;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.btnOutline:hover {
+  background: var(--border);
+}
+
+.btnSolid {
+  background: linear-gradient(135deg, var(--primary), var(--primary-light));
+  color: white;
+  border: none;
+  padding: 0.4rem 0.75rem;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 0.75rem;
+  cursor: pointer;
+  box-shadow: 0 4px 10px rgba(4, 75, 54, 0.2);
+  transition: all 0.2s;
+}
+
+.btnSolid:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 15px rgba(4, 75, 54, 0.3);
+}
+
+@media (min-width: 768px) {
+  .btnOutline, .btnSolid {
+    padding: 0.5rem 1.25rem;
+    font-size: 0.875rem;
+  }
+}
+
+.headerLogo {
+  width: 130px !important;
+  height: auto !important;
+  object-fit: contain;
+}
+
+@media (min-width: 480px) {
+  .headerLogo {
+    width: 170px !important;
+  }
+}
+
+@media (min-width: 768px) {
+  .headerLogo {
+    width: 220px !important;
+  }
+}
+
+.bannerSection {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  background-color: var(--background);
+}
+
+.bannerImage {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Instagram Section */
+.instaSection {
+  padding: 4rem 2rem;
+  background: var(--surface);
+  border-top: 1px solid var(--border);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.instaHeader {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.instaBadge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: rgba(225, 48, 108, 0.1);
+  color: #E1306C;
+  padding: 0.5rem 1rem;
+  border-radius: 9999px;
+  font-weight: 600;
+  font-size: 0.875rem;
+  margin-bottom: 1rem;
+}
+
+.instaTitle {
+  font-size: 2.5rem;
+  font-weight: 800;
+  color: var(--text);
+  letter-spacing: -1px;
+}
+
+.instaSubtitle {
+  margin-top: 0.5rem;
+  color: var(--text-muted);
+  font-size: 1.125rem;
+}
+
+.instaWidgetContainer {
+  width: 100%;
+  max-width: 1000px;
+  min-height: 400px;
+  background: var(--background);
+  border-radius: 24px;
+  border: 1px solid var(--border);
+  padding: 1rem;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+}
+
+.instaGrid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+}
+
+@media (min-width: 768px) {
+  .instaGrid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+.instaPost {
+  position: relative;
+  aspect-ratio: 1 / 1;
+  border-radius: 12px;
+  overflow: hidden;
+  display: block;
+  background-color: var(--border);
+}
+
+.instaPost:hover .instaOverlay {
+  opacity: 1;
+}
+
+.instaOverlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  opacity: 0;
+  transition: opacity 0.2s;
+  font-size: 2rem;
+}
+
+.footer {
+  padding: 3rem 2rem;
+  border-top: 1px solid var(--border);
+  text-align: center;
+  color: var(--text-muted);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.5rem;
+  background: var(--background);
+}

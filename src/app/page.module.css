@@ -1,0 +1,345 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  min-height: calc(100vh - 70px);
+  background-color: var(--background);
+  padding: 2rem;
+}
+
+.main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  max-width: 1200px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+.welcomeSection {
+  background: #E8F5E9; /* Light green background similar to screenshot */
+  border-radius: 16px;
+  padding: 3rem;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  text-align: left;
+  margin-bottom: 2rem;
+  position: relative;
+  overflow: hidden;
+}
+
+.welcomeGreeting {
+  font-size: 0.875rem;
+  font-weight: 700;
+  color: var(--primary);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 1rem;
+}
+
+.welcomeTitle {
+  font-size: 2.5rem;
+  font-weight: 800;
+  color: #1A1A1A;
+  margin-bottom: 0.5rem;
+}
+
+.welcomeTitle span {
+  color: var(--primary);
+}
+
+.welcomeSubtitle {
+  font-size: 1.1rem;
+  color: #4A4A4A;
+  margin-bottom: 2rem;
+  max-width: 600px;
+}
+
+.actions {
+  display: flex;
+  gap: 1rem;
+}
+
+.primaryButton {
+  background: var(--primary);
+  color: white;
+  padding: 0.75rem 1.5rem;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  transition: background-color 0.2s;
+}
+
+.primaryButton:hover {
+  background: var(--primary-light);
+}
+
+.secondaryButton {
+  background: white;
+  color: var(--text);
+  border: 1px solid var(--border);
+  padding: 0.75rem 1.5rem;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background-color 0.2s;
+}
+
+.secondaryButton:hover {
+  background: var(--background);
+}
+
+.cardsContainer {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+  margin-bottom: 3rem;
+}
+
+@media (max-width: 768px) {
+  .container {
+    padding: 1rem;
+  }
+  .welcomeSection {
+    padding: 1.5rem;
+  }
+  .welcomeTitle {
+    font-size: 1.8rem;
+  }
+  .welcomeSubtitle {
+    font-size: 1rem;
+    margin-bottom: 1.5rem;
+  }
+  .actions {
+    flex-direction: column;
+    width: 100%;
+  }
+  .primaryButton, .secondaryButton {
+    width: 100%;
+    justify-content: center;
+  }
+  .cardsContainer {
+    grid-template-columns: 1fr;
+  }
+}
+
+.financialCard {
+  background: white;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 1.5rem;
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.02);
+}
+
+.cardIcon {
+  width: 56px;
+  height: 56px;
+  background-color: var(--primary);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  flex-shrink: 0;
+}
+
+.cardContent {
+  display: flex;
+  flex-direction: column;
+}
+
+.cardLabel {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  margin-bottom: 0.25rem;
+}
+
+.cardValue {
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: var(--text);
+  margin-bottom: 0.25rem;
+}
+
+.cardSublabel {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+}
+
+/* Instagram Section */
+.instaSection {
+  background: transparent;
+  display: flex;
+  flex-direction: column;
+}
+
+.instaHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  margin-bottom: 1.5rem;
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 1rem;
+}
+
+.instaTitleContainer {
+  display: flex;
+  flex-direction: column;
+}
+
+.instaTitle {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--text);
+}
+
+.instaSubtitle {
+  color: var(--text-muted);
+  font-size: 0.9rem;
+  margin-top: 0.25rem;
+}
+
+.viewAllLink {
+  color: var(--text);
+  font-weight: 600;
+  font-size: 0.9rem;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.viewAllLink:hover {
+  text-decoration: underline;
+}
+
+.instaWidgetContainer {
+  width: 100%;
+  background: white;
+  border-radius: 16px;
+  border: 1px solid var(--border);
+  padding: 1.5rem;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.02);
+}
+
+.instaProfileHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 1.5rem;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.instaProfileInfo {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.instaAvatar {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  border: 2px solid #E1306C;
+  padding: 2px;
+}
+
+.instaAvatar img {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  object-fit: contain;
+}
+
+.instaProfileName {
+  font-weight: 700;
+  color: var(--text);
+  font-size: 1.1rem;
+}
+
+.instaProfileHandle {
+  color: var(--text-muted);
+  font-size: 0.9rem;
+}
+
+.instaStats {
+  display: flex;
+  gap: 1.5rem;
+}
+
+.instaStat {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.instaStatValue {
+  font-weight: 700;
+  color: var(--text);
+}
+
+.instaStatLabel {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+
+.instaFollowBtn {
+  background: #0095f6;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 0.5rem 1rem;
+  font-weight: 600;
+  font-size: 0.9rem;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.instaGrid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+}
+
+@media (min-width: 768px) {
+  .instaGrid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+.instaPost {
+  position: relative;
+  aspect-ratio: 1 / 1;
+  border-radius: 4px;
+  overflow: hidden;
+  display: block;
+  background-color: var(--border);
+}
+
+.instaPost:hover .instaOverlay {
+  opacity: 1;
+}
+
+.instaOverlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  opacity: 0;
+  transition: opacity 0.2s;
+  font-size: 2rem;
+}
